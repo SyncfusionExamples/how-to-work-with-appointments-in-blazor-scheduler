@@ -1,6 +1,6 @@
 # How to Work with Appointments in Blazor Scheduler    
 
-This sample highlights appointment management capabilities using the [Blazor Scheduler](https://www.syncfusion.com/blazor-components/blazor-scheduler), covering key configurations and features such as recurring events, time slots, resource handling, and appointment customization. It demonstrates how to build robust, feature-rich scheduling applications with Blazor and ASP.NET Core, serving as a practical reference for implementing advanced scheduling functionality.
+This sample highlights appointment management capabilities using the [Blazor Scheduler](https://www.syncfusion.com/scheduler-sdk/blazor-scheduler), covering key configurations and features such as recurring events, time slots, resource handling, and appointment customization. It demonstrates how to build robust, feature-rich scheduling applications with Blazor and ASP.NET Core, serving as a practical reference for implementing advanced scheduling functionality.
 
 ## Features
 
@@ -13,16 +13,31 @@ This sample highlights appointment management capabilities using the [Blazor Sch
 
 ## Prerequisites
 
-* Visual Studio 2022
-* .NET 10.0 or later
+- Visual Studio 2026 or Visual Studio Code
+- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 
-## Getting Started
+## How to run the project
 
-### Installation
+**Visual Studio 2026**:
 
-1. Checkout this project to your local machine
-2. Open the solution file using Visual Studio 2022
-3. Build the solution to automatically restore the required NuGet packages.
+* Checkout this project to a location in your disk.
+* Open the project (`WorkingWithAppointments.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Navigate to the repository root.
+
+```bash
+cd how-to-work-with-appointments-in-blazor-scheduler
+dotnet restore
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
 
 ### Configuration
 
@@ -41,8 +56,8 @@ Configure the Scheduler component in your Blazor pages to enable appointment man
 Explore the Syncfusion Blazor Scheduler documentation to learn more:
 
 * **Introduction**: https://blazor.syncfusion.com/documentation/introduction
-* **Schedule Component**: https://blazor.syncfusion.com/documentation/schedule/getting-started
-* **Appointments Guide**: https://blazor.syncfusion.com/documentation/scheduler/appointments
+* **Schedule Component**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/getting-started-with-server-app
+* **Appointments Guide**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/appointments
 
 ## Examples
 

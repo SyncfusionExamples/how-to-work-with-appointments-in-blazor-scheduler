@@ -6,7 +6,7 @@
 </SfSchedule>
 
 @code {
-    DateTime DateValue = new DateTime(2021, 5, 2);
+    DateTime DateValue = new DateTime(DateTime.Now.Year, 5, 2);
     View CurrentView = View.Month;
 
     public class AppointmentDataModel
@@ -28,10 +28,10 @@
 
     List<AppointmentDataModel> ScheduleData = new List<AppointmentDataModel>
     {
-        new AppointmentDataModel { Id = 1, Subject = "Scrum Meeting", StartTime = new DateTime(2021, 5, 3, 10, 0, 0), EndTime = new DateTime(2021, 5, 3, 11, 0, 0), RecurrenceRule = "FREQ=DAILY;INTERVAL=1;COUNT=5" },
-        new AppointmentDataModel { Id = 2, Subject = "Demo Meeting", StartTime = new DateTime(2021, 5, 4, 11, 0, 0), EndTime = new DateTime(2021, 5, 4, 12, 0, 0), IsBlock = true },
-        new AppointmentDataModel { Id = 3, Subject = "Core Team Meeting", StartTime = new DateTime(2021, 5, 6, 14, 30, 0), EndTime = new DateTime(2021, 5, 6, 15, 30, 0) },
-        new AppointmentDataModel { Id = 4, Subject = "Project Discussion", StartTime = new DateTime(2021, 5, 5, 16, 45, 0), EndTime = new DateTime(2021, 5, 5, 17, 30, 0) },
-        new AppointmentDataModel { Id = 5, Subject = "Testing", StartTime = new DateTime(2021, 5, 7, 10, 30, 0), EndTime = new DateTime(2021, 5, 7, 12, 00, 0), IsAllDay = true },
+        new AppointmentDataModel { Id = 1, Subject = "Scrum Meeting", StartTime = new DateTime(DateTime.Now.Year, 5, 4, 10, 0, 0), EndTime = new DateTime(DateTime.Now.Year, 5, 4, 11, 0, 0), RecurrenceRule = "FREQ=DAILY;INTERVAL=1;COUNT=5" },
+        new AppointmentDataModel { Id = 2, Subject = "Demo Meeting", StartTime = new DateTime(DateTime.Now.Year, 5, 5, 11, 0, 0), EndTime = new DateTime(DateTime.Now.Year, 5, 5, 12, 0, 0), IsBlock = true },
+        new AppointmentDataModel { Id = 3, Subject = "Core Team Meeting", StartTime = new DateTime(DateTime.Now.Year, 5, 7, 14, 30, 0), EndTime = new DateTime(DateTime.Now.Year, 5, 7, 15, 30, 0) },
+        new AppointmentDataModel { Id = 4, Subject = "Project Discussion", StartTime = new DateTime(DateTime.Now.Year, 5, 6, 16, 45, 0), EndTime = new DateTime(DateTime.Now.Year, 5, 6, 17, 30, 0) },
+        new AppointmentDataModel { Id = 5, Subject = "Testing", StartTime = new DateTime(DateTime.Now.Year, 5, 8, 10, 30, 0), EndTime = new DateTime(DateTime.Now.Year, 5, 8, 12, 00, 0), IsAllDay = true },
     };
 }

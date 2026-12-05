@@ -13,8 +13,8 @@ This sample highlights appointment management capabilities using the [Blazor Sch
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
@@ -27,29 +27,23 @@ This sample highlights appointment management capabilities using the [Blazor Sch
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `WorkingWithAppointments.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd how-to-work-with-appointments-in-blazor-scheduler
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
 Open the URL displayed in the terminal after the application starts.
-
-### Configuration
-
-Configure the Scheduler component in your Blazor pages to enable appointment management:
-
-* Set up appointment data sources
-* Configure working hours and business hours
-* Define resource settings
-* Customize appointment templates
-
-### Running the Application
-1. Press `F5` to start the application
 
 ## Documentation
 

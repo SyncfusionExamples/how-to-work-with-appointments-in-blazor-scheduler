@@ -1,6 +1,6 @@
 # How to Work with Appointments in Blazor Scheduler    
 
-This sample highlights appointment management capabilities using the [Blazor Scheduler](https://www.syncfusion.com/blazor-components/blazor-scheduler), covering key configurations and features such as recurring events, time slots, resource handling, and appointment customization. It demonstrates how to build robust, feature-rich scheduling applications with Blazor and ASP.NET Core, serving as a practical reference for implementing advanced scheduling functionality.
+This sample highlights appointment management capabilities using the [Blazor Scheduler](https://www.syncfusion.com/scheduler-sdk/blazor-scheduler), covering key configurations and features such as recurring events, time slots, resource handling, and appointment customization. It demonstrates how to build robust, feature-rich scheduling applications with Blazor and ASP.NET Core, serving as a practical reference for implementing advanced scheduling functionality.
 
 ## Features
 
@@ -13,36 +13,45 @@ This sample highlights appointment management capabilities using the [Blazor Sch
 
 ## Prerequisites
 
-* Visual Studio 2022
-* .NET 6.0 or later
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Getting Started
+## How to run the project
 
-### Installation
+**Visual Studio 2026**:
 
-1. Checkout this project to your local machine
-2. Open the solution file using Visual Studio 2022
-3. Build the solution to automatically restore the required NuGet packages.
+* Checkout this project to a location in your disk.
+* Open the project (`WorkingWithAppointments.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-### Configuration
+**Visual Studio Code**:
 
-Configure the Scheduler component in your Blazor pages to enable appointment management:
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `WorkingWithAppointments.csproj` file is located.
+* Restore the project dependencies:
 
-* Set up appointment data sources
-* Configure working hours and business hours
-* Define resource settings
-* Customize appointment templates
+```bash
+dotnet restore
+```
 
-### Running the Application
-1. Press `F5` to start the application
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## Documentation
 
 Explore the Syncfusion Blazor Scheduler documentation to learn more:
 
 * **Introduction**: https://blazor.syncfusion.com/documentation/introduction
-* **Schedule Component**: https://blazor.syncfusion.com/documentation/schedule/getting-started
-* **Appointments Guide**: https://blazor.syncfusion.com/documentation/scheduler/appointments
+* **Schedule Component**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/getting-started-with-server-app
+* **Appointments Guide**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/appointments
 
 ## Examples
 
